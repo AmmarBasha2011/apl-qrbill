@@ -1,0 +1,20 @@
+{
+  "name": "qrbill",
+  "package": "qrbill",
+  "version": "1.0.0",
+  "title": "مكتبة qrbill — مكتبة qrbill للغة APL للغة APL",
+  "description": "مكتبة qrbill للغة APL. كلمات عربية للغة APL تلف حزمة qrbill.",
+  "entry": "qrbill_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "qrbill"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "qrbill"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-qrbill"
+}
