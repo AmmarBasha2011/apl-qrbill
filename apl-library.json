@@ -3,7 +3,7 @@
  "package": "qrbill",
  "version": "1.0.0",
  "title": "مكتبة qrbill للغة APL",
- "description": "مكتبة qrbill للغة APL. كلمات عربية للغة APL تلف حزمة qrbill.",
+ "description": "توليد فواتير الدفع السويسرية بأسماء عربية: الرموز وملفات SVG.",
  "entry": "qrbill_funcs.py",
  "license": "PSF-2.0",
  "python": ">=3.9",
